@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MBD | المتحف الرقمي</title>
+  <meta name="description" content="المتحف الرقمي الرسمي لـ MBD — معرض للمشاريع، التطبيقات، آخر الأحداث، ومنصات التواصل الاجتماعي." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/png" href="assets/mbd-logo.png" />
+  <script>document.documentElement.classList.add('js-anim');</script>
+</head>
+<body>
+  <!-- Architectural Museum Grid Background -->
+  <div class="museum-grid-bg" aria-hidden="true"></div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="MBD الصفحة الرئيسية">
+        <img src="Neon%20Green%20Robot%20Headphones%20Mascot.png" alt="شعار MBD" class="brand-logo-img" style="height: 44px; width: auto; object-fit: contain;" />
+        <div class="brand-text">
+          <span class="brand-name">M<span style="color: var(--mbd-green);">B</span>D</span>
+          <span class="brand-sub">المتحف الرقمي</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="التنقل الرئيسي">
+        <a href="#hall" class="nav-link active">القاعة الرئيسية</a>
+        <a href="#projects" class="nav-link">المشاريع</a>
+        <a href="#apps" class="nav-link">التطبيقات</a>
+        <a href="#events" class="nav-link">آخر الأحداث</a>
+        <a href="#social" class="nav-link">التواصل</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#social" class="btn btn-primary btn-sm">
+          <span class="status-dot"></span>
+          تواصل معي
+        </a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="فتح القائمة" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#hall" class="mobile-nav-link">القاعة الرئيسية</a>
+      <a href="#projects" class="mobile-nav-link">المشاريع</a>
+      <a href="#apps" class="mobile-nav-link">التطبيقات</a>
+      <a href="#events" class="mobile-nav-link">آخر الأحداث</a>
+      <a href="#social" class="mobile-nav-link">التواصل</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Exhibition Hall -->
+    <section class="hero-section" id="hall">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="exhibit-pill">
+            <span class="exhibit-code">HALL 00</span>
+            <span class="pill-divider"></span>
+            <span>المعرض الدائم • إبداعات MBD</span>
+          </div>
+
+          <h1 class="hero-title">
+            أهلاً بك في
+            <span class="highlight-word">متحف MBD</span>
+            الرقمي
+          </h1>
+
+          <p class="hero-description">
+            مساحة عرض رقمية مضيئة توثق مسيرتي في بناء <strong>المشاريع التقنية</strong>، تطوير <strong>التطبيقات</strong>، مشاركة <strong>آخر الأحداث والإنجازات</strong>، وربط جميع منصات التواصل الخاصة بي في مكان واحد.
+          </p>
+
+          <!-- MBD-VIDEO Skill Download Card -->
+          <div class="skill-download-card">
+            <div class="skill-card-info">
+              <div class="skill-icon-badge" style="padding: 2px; overflow: hidden;">
+                <img src="assets/mbd-skill-logo.png" alt="MBD-VIDEO" style="width: 100%; height: 100%; object-fit: cover;" />
+              </div>
+              <div class="skill-text-group">
+                <div class="skill-title-row">
+                  <strong class="skill-title" dir="ltr">MBD-VIDEO</strong>
+                  <span class="exhibit-code">SKILL</span>
+                </div>
+                <p class="skill-desc">تحميل حزمة مهارة إنتاج وتحرير الفيديو الاحترافي</p>
+              </div>
+            </div>
+            <a href="assets/MBD-VIDEO.zip" download="MBD-VIDEO.zip" class="btn btn-dark btn-sm skill-download-btn">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              تحميل المهارة
+            </a>
+          </div>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-dark btn-lg">
+              استكشف المشاريع
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M19 12H5M12 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#apps" class="btn btn-outline btn-lg">تصفح التطبيقات</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-num" data-target="12">12+</span>
+              <span class="metric-label">مشروع منجز</span>
+            </div>
+            <div class="metric-sep"></div>
+            <div class="metric-item">
+              <span class="metric-num" data-target="3">03</span>
+              <span class="metric-label">تطبيقات نشطة</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Museum Showcase Plaque -->
+        <div class="hero-showcase">
+          <div class="plaque-card">
+            <div class="plaque-header">
+              <span class="plaque-tag">EXHIBIT // MBD-IDENTITY</span>
+              <span class="plaque-live">مفتوح للزوار</span>
+            </div>
+
+            <div class="plaque-stage" style="padding: 1rem;">
+              <div class="logo-pedestal">
+                <img src="assets/mbd-showcase.jpg" alt="شعار MBD" class="mbd-vector-logo" style="width: 100%; max-height: 230px; border-radius: 12px; object-fit: cover;" />
+              </div>
+              <div class="plaque-caption">
+                <span>الهوية البصرية الرسمية</span>
+                <span class="mono-tag">#F3F4F6 • #2EE639 • #111317</span>
+              </div>
+            </div>
+
+            <div class="plaque-footer">
+              <div class="quick-wings">
+                <a href="#projects" class="wing-chip">جناح المشاريع</a>
+                <a href="#apps" class="wing-chip">جناح التطبيقات</a>
+                <a href="#events" class="wing-chip">آخر الأحداث</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wing 01: Projects Gallery -->
+    <section class="museum-section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="wing-number">WING 01 // الجناح الأول</span>
+            <h2 class="section-title">معرض المشاريع</h2>
+            <p class="section-subtitle">مختارات من أبرز الأعمال والأنظمة الرقمية المعروضة بتفاصيلها وتقنياتها.</p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="تصفية المشاريع">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">الكل</button>
+            <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">مواقع ويب</button>
+            <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false">تطبيقات الهاتف</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1 -->
+          <article class="exhibit-card" data-category="web" data-id="prj-01">
+            <div class="exhibit-thumb" style="padding: 0; overflow: hidden;">
+              <span class="exhibit-badge" style="z-index: 2;">مواقع ويب</span>
+              <img src="assets/mh-manwir.jpg" alt="MH MANWIR" class="thumb-visual" style="width: 100%; height: 100%; object-fit: cover; display: block;" />
+            </div>
+            <div class="exhibit-body">
+              <h3 class="exhibit-title">MH MANWIR</h3>
+              <p class="exhibit-desc">موقع ملابس رجالية صيفية باجود انواع القماش والالوان المتوفرة تفضل بالنقر</p>
+              <div class="tech-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JS</span>
+                <span>Firebase</span>
+              </div>
+              <a href="https://hhcgjvhcnk-ux.github.io/MH-Manwir-web/" target="_blank" rel="noopener noreferrer" class="card-action-btn">
+                زيارة الموقع
+                <span>←</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="exhibit-card" data-category="web" data-id="prj-02">
+            <div class="exhibit-thumb" style="padding: 0; overflow: hidden;">
+              <span class="exhibit-badge" style="z-index: 2;">مواقع ويب</span>
+              <img src="assets/fashion-hanin.jpg" alt="Fashion Hanin" class="thumb-visual" style="width: 100%; height: 100%; object-fit: cover; display: block;" />
+            </div>
+            <div class="exhibit-body">
+              <h3 class="exhibit-title">Fashion Hanin</h3>
+              <p class="exhibit-desc">موقع لبيع ملابس نسائية بتصاميم أنيقة وألوان متجددة، تفضل بالنقر لاستكشاف المتجر.</p>
+              <div class="tech-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JS</span>
+                <span>Firebase</span>
+              </div>
+              <a href="https://fashionbyhanin-arch.github.io/Fashion-Hanin/index.html" target="_blank" rel="noopener noreferrer" class="card-action-btn">
+                زيارة الموقع
+                <span>←</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="exhibit-card" data-category="web" data-id="prj-03">
+            <div class="exhibit-thumb" style="padding: 0; overflow: hidden;">
+              <span class="exhibit-badge" style="z-index: 2;">مواقع ويب</span>
+              <img src="assets/ayda-brand.jpg" alt="AYDA-BRAND" class="thumb-visual" style="width: 100%; height: 100%; object-fit: cover; display: block;" />
+            </div>
+            <div class="exhibit-body">
+              <h3 class="exhibit-title">AYDA-BRAND</h3>
+              <p class="exhibit-desc">متجر أزياء راقية وإطلالات عصرية بخامات فاخرة وتفاصيل متقنة، تفضل بالنقر لزيارة المتجر.</p>
+              <div class="tech-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JS</span>
+                <span>Firebase</span>
+              </div>
+              <a href="https://aydabrand2026-boop.github.io/ayda_brand-shop-/" target="_blank" rel="noopener noreferrer" class="card-action-btn">
+                زيارة الموقع
+                <span>←</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 4 (App: TUSSI) -->
+          <article class="exhibit-card" data-category="ai" data-id="prj-04">
+            <div class="exhibit-thumb" style="padding: 0; overflow: hidden;">
+              <span class="exhibit-badge" style="z-index: 2;">تطبيقات الهاتف</span>
+              <img src="assets/tussi-icon.jpg" alt="TUSSI" class="thumb-visual" style="width: 100%; height: 100%; object-fit: cover; display: block;" />
+            </div>
+            <div class="exhibit-body">
+              <h3 class="exhibit-title">TUSSI</h3>
+              <p class="exhibit-desc">تطبيق لادارة الاقمشة والطلبات والحساب السريع</p>
+              <div class="tech-tags">
+                <span>Flutter</span>
+                <span>Firebase</span>
+                <span>V4.0.0</span>
+              </div>
+              <button class="card-action-btn open-modal-btn" data-modal-type="app" data-title="TUSSI" data-code="APP-01" data-category="تطبيقات الهاتف" data-year="V4.0.0" data-desc="تطبيق لادارة الاقمشة والطلبات والحساب السريع مع واجهة واضحة ومتابعة فورية للطلبات." data-tags="Flutter,Firebase,Push Notifications,Offline Sync">
+                تفاصيل التطبيق
+                <span>←</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 5 (App: kridi) -->
+          <article class="exhibit-card" data-category="ai" data-id="prj-05">
+            <div class="exhibit-thumb" style="padding: 0; overflow: hidden;">
+              <span class="exhibit-badge" style="z-index: 2;">تطبيقات الهاتف</span>
+              <img src="assets/kridi-icon.jpg" alt="kridi" class="thumb-visual" style="width: 100%; height: 100%; object-fit: cover; display: block;" />
+            </div>
+            <div class="exhibit-body">
+              <h3 class="exhibit-title">kridi</h3>
+              <p class="exhibit-desc">تطبيق خاص بإدارة أموالك وتتبع المصاريف والديون بسهولة ووضوح.</p>
+              <div class="tech-tags">
+                <span>Flutter</span>
+                <span>Firebase</span>
+                <span>V2.5.0</span>
+              </div>
+              <button class="card-action-btn open-modal-btn" data-modal-type="app" data-title="kridi" data-code="APP-02" data-category="تطبيقات الهاتف" data-year="V2.5.0" data-desc="تطبيق خاص بإدارة أموالك وتتبع المصاريف والديون والميزانية اليومية بواجهة سريعة وواضحة." data-tags="Flutter,Firebase,Finance,Offline Sync">
+                تفاصيل التطبيق
+                <span>←</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 6 (App: MD music) -->
+          <article class="exhibit-card" data-category="ai" data-id="prj-06">
+            <div class="exhibit-thumb" style="padding: 0; overflow: hidden;">
+              <span class="exhibit-badge" style="z-index: 2;">تطبيقات الهاتف</span>
+              <img src="assets/md-music.ico" alt="MD music" class="thumb-visual" style="width: 100%; height: 100%; object-fit: cover; display: block;" />
+            </div>
+            <div class="exhibit-body">
+              <h3 class="exhibit-title">MD music</h3>
+              <p class="exhibit-desc">تطبيق موسيقي للاستماع وإدارة قوائم التشغيل بجودة عالية وتجربة استخدام سلسة.</p>
+              <div class="tech-tags">
+                <span>Flutter</span>
+                <span>Audio Engine</span>
+                <span>V2.0.0</span>
+              </div>
+              <button class="card-action-btn open-modal-btn" data-modal-type="app" data-title="MD music" data-code="APP-03" data-category="تطبيقات الهاتف" data-year="V2.0.0" data-desc="تطبيق موسيقي متكامل للاستماع وإدارة قوائم التشغيل بجودة صوت عالية وواجهة أنيقة." data-tags="Audio Engine,Offline Mode,Playlists,Flutter">
+                تفاصيل التطبيق
+                <span>←</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wing 02: Apps Showcase -->
+    <section class="museum-section section-alt" id="apps">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="wing-number">WING 02 // الجناح الثاني</span>
+            <h2 class="section-title">جناح التطبيقات</h2>
+            <p class="section-subtitle">تطبيقاتي المصممة للهواتف والأجهزة الذكية بأداء سلس وتجربة استخدام دقيقة.</p>
+          </div>
+        </div>
+
+        <div class="apps-grid">
+          <!-- App 1 -->
+          <article class="app-card">
+            <div class="app-card-top">
+              <div class="app-icon-box" style="padding: 0; overflow: hidden;">
+                <img src="assets/tussi-icon.jpg" alt="TUSSI" style="width: 100%; height: 100%; object-fit: cover;" />
+              </div>
+              <div class="app-meta">
+                <span class="app-version">V4.0.0</span>
+                <span class="app-status available">متاح الآن</span>
+              </div>
+            </div>
+            <h3 class="app-title">TUSSI</h3>
+            <p class="app-desc">تطبيق لادارة الاقمشة والطلبات والحساب السريع</p>
+            <div class="platform-badges">
+              <span class="platform-pill">iOS</span>
+              <span class="platform-pill">Android</span>
+              <span class="platform-pill">Web</span>
+            </div>
+            <div class="app-footer">
+              <button class="btn btn-dark btn-sm open-modal-btn" data-modal-type="app" data-title="TUSSI" data-code="APP-01" data-category="iOS / Android / Web" data-year="V4.0.0" data-desc="تطبيق لادارة الاقمشة والطلبات والحساب السريع مع واجهة واضحة ومتابعة فورية للطلبات." data-tags="Flutter,Firebase,Push Notifications,Offline Sync">
+                تفاصيل التطبيق
+              </button>
+            </div>
+          </article>
+
+          <!-- App 2 -->
+          <article class="app-card">
+            <div class="app-card-top">
+              <div class="app-icon-box" style="padding: 0; overflow: hidden;">
+                <img src="assets/kridi-icon.jpg" alt="kridi" style="width: 100%; height: 100%; object-fit: cover;" />
+              </div>
+              <div class="app-meta">
+                <span class="app-version">V2.5.0</span>
+                <span class="app-status available">متاح الآن</span>
+              </div>
+            </div>
+            <h3 class="app-title">kridi</h3>
+            <p class="app-desc">تطبيق خاص بإدارة أموالك وتتبع المصاريف والديون بسهولة ووضوح.</p>
+            <div class="platform-badges">
+              <span class="platform-pill">iOS</span>
+              <span class="platform-pill">Android</span>
+              <span class="platform-pill">Web</span>
+            </div>
+            <div class="app-footer">
+              <button class="btn btn-dark btn-sm open-modal-btn" data-modal-type="app" data-title="kridi" data-code="APP-02" data-category="iOS / Android / Web" data-year="V2.5.0" data-desc="تطبيق خاص بإدارة أموالك وتتبع المصاريف والديون والميزانية اليومية بواجهة سريعة وواضحة." data-tags="Flutter,Firebase,Finance,Offline Sync">
+                تفاصيل التطبيق
+              </button>
+            </div>
+          </article>
+
+          <!-- App 3 -->
+          <article class="app-card">
+            <div class="app-card-top">
+              <div class="app-icon-box" style="padding: 0; overflow: hidden;">
+                <img src="assets/md-music.ico" alt="MD music" style="width: 100%; height: 100%; object-fit: cover;" />
+              </div>
+              <div class="app-meta">
+                <span class="app-version">V2.0.0</span>
+                <span class="app-status available">متاح الآن</span>
+              </div>
+            </div>
+            <h3 class="app-title">MD music</h3>
+            <p class="app-desc">تطبيق موسيقي للاستماع وإدارة قوائم التشغيل بجودة عالية وتجربة استخدام سلسة.</p>
+            <div class="platform-badges">
+              <span class="platform-pill">iOS</span>
+              <span class="platform-pill">Android</span>
+              <span class="platform-pill">Desktop</span>
+            </div>
+            <div class="app-footer">
+              <button class="btn btn-dark btn-sm open-modal-btn" data-modal-type="app" data-title="MD music" data-code="APP-03" data-category="iOS / Android / Desktop" data-year="V2.0.0" data-desc="تطبيق موسيقي متكامل للاستماع وإدارة قوائم التشغيل بجودة صوت عالية وواجهة أنيقة." data-tags="Audio Engine,Offline Mode,Playlists,Flutter">
+                تفاصيل التطبيق
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wing 03: Latest Events & Updates -->
+    <section class="museum-section" id="events">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="wing-number">WING 03 // الجناح الثالث</span>
+            <h2 class="section-title">آخر الأحداث والمستجدات</h2>
+            <p class="section-subtitle">سجل زمني لأحدث الإطلاقات، التحديثات، والمحطات المهمة في مسيرة MBD.</p>
+          </div>
+        </div>
+
+        <div class="timeline-wrapper">
+          <!-- Event 1 -->
+          <article class="timeline-item">
+            <div class="timeline-marker">
+              <span class="marker-dot active"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="event-date">ديسمبر 2026</span>
+                <span class="event-tag tag-green">إطلاق جديد</span>
+              </div>
+              <h3 class="event-title">افتتاح المتحف الرقمي الرسمي لـ MBD</h3>
+              <p class="event-desc">
+                إطلاق النسخة المضيئة الجديدة من موقع MBD بتصميم مستوحى من المتاحف الحديثة، يجمع المشاريع والتطبيقات وحسابات التواصل في واجهة واحدة.
+              </p>
+            </div>
+          </article>
+
+          <!-- Event 2 -->
+          <article class="timeline-item">
+            <div class="timeline-marker">
+              <span class="marker-dot"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="event-date">9 نوفمبر 2026</span>
+                <span class="event-tag">تحديث رئيسي</span>
+              </div>
+              <h3 class="event-title">تحديث تطبيق MD music إلى الإصدار 2.0.0</h3>
+              <p class="event-desc">
+                تحسين جودة الصوت وأداء مشغل الموسيقى، مع تطوير إدارة قوائم التشغيل وتجربة استخدام أسرع وأكثر سلاسة.
+              </p>
+            </div>
+          </article>
+
+          <!-- Event 3 -->
+          <article class="timeline-item">
+            <div class="timeline-marker">
+              <span class="marker-dot"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="event-date">أكتوبر 2026</span>
+                <span class="event-tag">إنجاز</span>
+              </div>
+              <h3 class="event-title">إصدار تطبيق كريدي (kridi) لأول مرة للسوق</h3>
+              <p class="event-desc">
+                إطلاق النسخة الأولى من تطبيق كريدي لإدارة الأموال والمصاريف والديون بواجهة عربية سهلة وسريعة.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wing 04: Social Media Hub -->
+    <section class="museum-section section-alt" id="social">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="wing-number">WING 04 // جناح التواصل</span>
+          <h2 class="section-title">منصات التواصل الاجتماعي</h2>
+          <p class="section-subtitle">تواصل معي مباشرة أو تابع يومياتي ومشاريعي الجديدة عبر حساباتي الرسمية.</p>
+        </div>
+
+        <div class="social-grid">
+          <!-- Instagram -->
+          <a href="https://www.instagram.com/moh_bah_dev/" target="_blank" rel="noopener noreferrer" class="social-card" data-platform="instagram">
+            <div class="social-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <circle cx="12" cy="12" r="4.5" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </div>
+            <div class="social-info">
+              <span class="social-name">إنستغرام (Instagram)</span>
+              <span class="social-handle" dir="ltr">@moh_bah_dev</span>
+            </div>
+            <span class="social-arrow">↗</span>
+          </a>
+
+          <!-- TikTok -->
+          <a href="https://www.tiktok.com/@mbd_dev1" target="_blank" rel="noopener noreferrer" class="social-card" data-platform="tiktok">
+            <div class="social-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="social-info">
+              <span class="social-name">تيك توك (TikTok)</span>
+              <span class="social-handle" dir="ltr">@mbd_dev1</span>
+            </div>
+            <span class="social-arrow">↗</span>
+          </a>
+
+          <!-- WhatsApp -->
+          <a href="https://wa.me/0655603829" target="_blank" rel="noopener noreferrer" class="social-card" data-platform="whatsapp">
+            <div class="social-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="social-info">
+              <span class="social-name">واتساب (WhatsApp)</span>
+              <span class="social-handle" dir="ltr">0655603829</span>
+            </div>
+            <span class="social-arrow">↗</span>
+          </a>
+
+          <!-- Telegram -->
+          <a href="https://t.me/mouh_camera" target="_blank" rel="noopener noreferrer" class="social-card" data-platform="telegram">
+            <div class="social-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="social-info">
+              <span class="social-name">تيليغرام (Telegram)</span>
+              <span class="social-handle" dir="ltr">@mouh_camera</span>
+            </div>
+            <span class="social-arrow">↗</span>
+          </a>
+
+          <!-- GitHub -->
+          <a href="https://github.com/Gt2433" target="_blank" rel="noopener noreferrer" class="social-card" data-platform="github">
+            <div class="social-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="social-info">
+              <span class="social-name">جيت هب (GitHub)</span>
+              <span class="social-handle" dir="ltr">github.com/Gt2433</span>
+            </div>
+            <span class="social-arrow">↗</span>
+          </a>
+
+          <!-- Direct Email Copy -->
+          <button type="button" class="social-card copy-email-btn" id="copyEmailBtn" data-email="hhcgjvhcnk1@gmail.com">
+            <div class="social-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="M22 6l-10 7L2 6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="social-info">
+              <span class="social-name">البريد الإلكتروني</span>
+              <span class="social-handle"><span dir="ltr">hhcgjvhcnk1@gmail.com</span> (اضغط للنسخ)</span>
+            </div>
+            <span class="social-arrow">⧉</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-badge-dark small">
+          <img src="assets/mbd-logo.png" alt="شعار MBD" class="brand-logo-img" />
+        </span>
+        <div>
+          <strong class="footer-title">MBD — المتحف الرقمي</strong>
+          <p class="footer-note">صُمم بعناية ليعرض المشاريع والتطبيقات وآخر الأحداث في بيئة مضيئة.</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#hall">الرئيسية</a>
+        <a href="#projects">المشاريع</a>
+        <a href="#apps">التطبيقات</a>
+        <a href="#events">الأحداث</a>
+        <a href="#social">التواصل</a>
+      </div>
+      <div class="footer-copy">© 2026 MBD. جميع الحقوق محفوظة.</div>
+    </div>
+  </footer>
+
+  <!-- Museum Exhibit Modal -->
+  <div class="modal-backdrop" id="exhibitModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <span class="exhibit-code" id="modalCode">PRJ-01</span>
+        <button class="modal-close" id="modalClose" aria-label="إغلاق النافذة">✕</button>
+      </div>
+      <div class="modal-body">
+        <span class="modal-category" id="modalCategory">تصنيف</span>
+        <h3 class="modal-title" id="modalTitle">عنوان المعروض</h3>
+        <p class="modal-year" id="modalYear">2026</p>
+        <p class="modal-desc" id="modalDesc">وصف تفصيلي للمعروض.</p>
+        <div class="modal-tags" id="modalTags"></div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-dark" id="modalDoneBtn">إغلاق اللوحة</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>تم نسخ البريد الإلكتروني بنجاح</div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
